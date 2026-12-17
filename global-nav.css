@@ -1,0 +1,18 @@
+.atlas-global-header{box-sizing:border-box;display:flex!important;align-items:center;justify-content:space-between;gap:24px;width:100%;max-width:none;min-height:100px;height:auto;padding:18px clamp(18px,4vw,64px);margin:0;border-bottom:1px solid var(--line);background:var(--paper,var(--bg));color:var(--ink)}
+.atlas-global-header .atlas-brand{display:inline-flex;align-items:center;gap:14px;flex:none;white-space:nowrap;text-decoration:none;color:inherit}
+.atlas-global-header .atlas-brand .mark{font-size:48px;line-height:1;color:var(--accent)}
+.atlas-global-header .atlas-brand .brand-name{font-size:var(--type-6);white-space:nowrap}
+.atlas-global-header .atlas-brand .brand-name strong{font-size:inherit}
+.atlas-global-header .atlas-global-nav{display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.3vw,22px);flex-wrap:wrap}
+.atlas-global-header .atlas-global-nav a,.atlas-global-header .atlas-global-nav .about-trigger{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 10px;color:inherit;text-decoration:none;font:600 var(--type-3)/1.3 var(--font);white-space:nowrap}
+.atlas-global-header .atlas-global-nav a:hover,.atlas-global-header .atlas-global-nav a[aria-current=page]{color:var(--accent)}
+.atlas-global-header .atlas-global-nav :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.atlas-global-header .theme-toggle{display:inline-flex;align-items:center;gap:8px;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card,var(--bg));color:var(--ink);font:600 var(--type-2)/1.3 var(--font);cursor:pointer}
+@media(max-width:800px){.atlas-global-header{flex-wrap:wrap;gap:10px 16px}.atlas-global-header .atlas-global-nav{flex:1 1 100%;justify-content:center;gap:4px}.atlas-global-header .atlas-global-nav a,.atlas-global-header .atlas-global-nav .about-trigger{font-size:var(--type-2);padding-inline:8px}}
+
+/* A consistent interaction for the site mark, including keyboard focus. */
+.atlas-global-header .atlas-brand .brand-name,.atlas-global-header .atlas-brand .mark{transition:color .2s ease,transform .3s ease}
+.atlas-global-header .atlas-brand:hover .brand-name,.atlas-global-header .atlas-brand:focus-visible .brand-name{color:var(--accent)}
+.atlas-global-header .atlas-brand:hover .mark,.atlas-global-header .atlas-brand:focus-visible .mark{transform:rotate(45deg)}
+.atlas-global-header .atlas-brand:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){.atlas-global-header .atlas-brand .brand-name,.atlas-global-header .atlas-brand .mark{transition:none}}

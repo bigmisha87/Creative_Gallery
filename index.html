@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151719">
+  <meta name="description" content="גלריית קריאייטיב מתוך האוסף של מישה. חוקרים מודעות, מסרים וטכניקות חשיבה דרך דוגמאות וניתוח חזותי.">
+  <title>גלריית קריאייטיב — האוסף של מישה</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=type-system1">
+  <link rel="stylesheet" href="enriched.css?v=type-system1">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('misha-atlas-theme')||'dark'}catch{document.documentElement.dataset.theme='dark'}</script>
+  <link rel="stylesheet" href="theme-editor.css?v=type-system1">
+  <link rel="stylesheet" href="atlas-ui.css?v=gallery-hide1">
+  <link rel="stylesheet" href="typography.css?v=readable-headings1">
+<link rel="stylesheet" href="global-nav.css?v=2"><link rel="stylesheet" href="home-compact.css?v=4"><link rel="stylesheet" href="gallery-bulk.css?v=2"></head>
+<body>
+  <a class="skip-link" href="#collection">דילוג לגלריה</a>
+  <header class="site-header atlas-global-header"><a class="wordmark atlas-brand" href="index.html" aria-label="גלריית קריאייטיב, ראש העמוד"><span class="mark" aria-hidden="true">✳</span><span class="brand-name">גלריית <strong>קריאייטיב</strong></span></a><nav class="atlas-global-nav" aria-label="ניווט ראשי"><a href="index.html#collection" aria-current="page">גלריה</a><span id="viewer-role" class="viewer-role">אורח</span><button id="editor-toggle" class="editor-toggle" type="button" hidden>מצב עריכה</button><button class="about-trigger text-button" type="button">על הפרויקט</button><button class="theme-toggle" data-theme-toggle type="button" aria-label="מעבר למצב בהיר">☀</button></nav></header>
+  <section id="editor-toolbar" class="editor-toolbar" aria-label="כלי עריכה" hidden><div><strong>עורכים את האוסף</strong><span class="editor-hint">גררו נושאים ומודעות לשינוי הסדר</span><p id="editor-status" role="status" aria-live="polite">כל השינויים שמורים</p></div><div class="editor-toolbar-actions"><button id="editor-save" class="primary-button" type="button">שמירת שינויים</button><button id="editor-undo" class="secondary-button" type="button" disabled>צעד אחורה</button><button id="editor-redo" class="secondary-button" type="button" disabled>צעד קדימה</button><button id="editor-discard" class="secondary-button" type="button">ביטול שינויים</button><button id="editor-site" class="secondary-button" type="button">עריכת העמוד</button><button id="editor-preview" class="secondary-button" type="button">תצוגת אורח</button></div></section>
+  <p id="editor-availability" class="editor-availability" role="status" hidden></p>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-main">
+        <div class="eyebrow"><span class="status-dot"></span> מחקר קריאייטיב <span class="mono" dir="ltr">THE CREATIVE ATLAS</span></div>
+        <h1 id="hero-title">מאחורי כל מודעה,<br>יש <span class="highlight">דרך לחשוב.</span></h1>
+        <p class="hero-description">אוסף של רעיונות, מפורק למסר, לוויזואל ולמהלך שמחבר ביניהם.<br class="desktop-break"> בחרו טכניקה, פתחו מודעה וגלו איך הרעיון עובד.</p>
+        <a class="primary-button" href="#collection">לחקור את האוסף <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="hero-index" aria-label="נתוני האוסף">
+        <div class="index-label"><span>מפתח האוסף</span><span class="mono" dir="ltr">INDEX / 001</span></div>
+        <div class="stat-row"><strong id="technique-count" class="stat-number">—</strong><span>טכניקות<br>בגלריה</span></div>
+        <div class="stat-row"><strong id="example-count" class="stat-number">—</strong><span>פריטים<br>באוסף</span></div>
+        <div class="index-bottom"><span class="asterisk" aria-hidden="true">✳</span><p>מודעות ודוגמאות לימוד<br>מכל מקורות האוסף.</p></div>
+        <details id="inventory-details" class="inventory-details" hidden><summary><span id="inventory-summary"></span><span aria-hidden="true">+</span></summary><div id="inventory-breakdown"></div></details>
+        <p id="scan-status" class="scan-status" aria-live="polite">נתוני הגלריה מתעדכנים עם טעינת האוסף</p>
+      </aside>
+    </section>
+    <section id="collection" class="collection" aria-label="אוסף המודעות">
+      <div class="collection-toolbar">
+        <div class="collection-heading"><button id="back-to-collection" class="collection-back text-button" data-technique="all" hidden><span aria-hidden="true">→</span> כל האוסף</button><span id="collection-eyebrow" class="eyebrow mono">THE COLLECTION</span><h2 id="collection-title">לכל רעיון יש שיטה.</h2></div>
+        <div class="filter-controls">
+          <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="search" type="search" placeholder="חיפוש מותג, טכניקה או רעיון…" aria-label="חיפוש באוסף" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+          <label class="brand-field"><span class="sr-only">סינון לפי מותג</span><select id="brand-filter" aria-label="סינון לפי מותג"><option value="">כל המותגים</option></select><span aria-hidden="true">⌄</span></label>
+        </div>
+      </div>
+      <details id="hidden-gallery-items" class="hidden-gallery-items" hidden><summary>תמונות שהוסרו מהגלריה (<span id="hidden-gallery-count">0</span>)</summary><p>ההסרה נשמרת בדפדפן הזה בלבד. התמונות נשארות בשיעורים.</p><div id="hidden-gallery-list"></div></details><div class="catalog-layout">
+        <aside class="technique-sidebar" aria-label="בחירת טכניקה"><div class="sidebar-head"><span>הטכניקות באוסף</span><span id="sidebar-count" class="mono">30</span></div><nav data-sort-container="groups" id="technique-nav" aria-label="טכניקות"></nav><p class="sidebar-note">השמות והשיוך הם מתוך<br>המיון המקורי של מישה.</p></aside>
+        <div class="catalog-main">
+          <div class="results-bar"><p id="results-count" role="status" aria-live="polite">טוען את האוסף…</p><div class="gallery-view-controls"><div class="density-control" role="group" aria-label="גודל התמונות בגלריה"><button type="button" data-density="comfortable" aria-pressed="true" title="תמונות גדולות ומרווחות"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="6" height="6"/><rect x="12" y="2" width="6" height="6"/><rect x="2" y="12" width="6" height="6"/><rect x="12" y="12" width="6" height="6"/></svg><span>מרווחת</span></button><button type="button" data-density="compact" aria-pressed="false" title="יותר תמונות בכל שורה"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2h4v4H2zM8 2h4v4H8zM14 2h4v4h-4zM2 8h4v4H2zM8 8h4v4H8zM14 8h4v4h-4zM2 14h4v4H2zM8 14h4v4H8zM14 14h4v4h-4z"/></svg><span>צפופה</span></button></div><button id="reset-filters" class="text-button" hidden>איפוס סינון <span aria-hidden="true">×</span></button></div></div>
+          <div id="gallery-bulk-bar" class="gallery-bulk-bar" hidden><strong id="gallery-bulk-count" aria-live="polite">0 נבחרו</strong><button type="button" id="gallery-bulk-all">בחירת המודעות המוצגות</button><button type="button" id="gallery-bulk-clear">ניקוי בחירה</button><button type="button" id="gallery-bulk-edit" class="primary-button">שיוך לקטגוריות</button><button type="button" id="gallery-bulk-remove" class="gallery-bulk-danger">הסרה מהגלריה</button><span>אפשר לבחור טווח בעזרת Shift</span></div>
+          <div id="gallery"><div class="loading-state"><span class="loading-mark">✳</span><p>פותחים את האוסף…</p></div></div>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+  <footer class="site-footer"><span class="footer-brand">גלריית קריאייטיב. <span>האוסף של מישה</span></span><p>המיון המקורי נשמר. ההסברים הם ניתוח של הדוגמאות; פרטים שלא זוהו בוודאות מסומנים בכרטיסייה.</p><span class="mono">RESEARCH POC · 01</span></footer>
+  <dialog id="example-dialog" aria-labelledby="example-title">
+    <div class="dialog-toolbar"><span id="dialog-position" class="mono"></span><div class="dialog-actions"><button id="prev-example" class="icon-button" aria-label="הדוגמה הקודמת">→</button><button id="next-example" class="icon-button" aria-label="הדוגמה הבאה">←</button><span class="toolbar-divider"></span><button id="close-example" class="icon-button close-button" aria-label="סגירה">×</button></div></div>
+    <div class="example-dialog-body"><section class="example-analysis"><div class="example-technique"></div><p class="example-brand"></p><h2 id="example-title"></h2><div id="example-sections"></div><div class="example-links"><a id="source-link" target="_blank" rel="noopener">למקור ב־Drive <span aria-hidden="true">↗</span></a><button id="copy-analysis" class="text-button">העתקת הניתוח</button></div><p class="analysis-caption">קריאה חזותית של הדוגמה במסגרת המיון המקורי.</p></section><div class="example-visual"><p id="image-status" class="image-status" role="status" hidden></p><img id="example-image" alt=""><label id="source-pages" class="source-pages" hidden><span class="sr-only">עמוד בקובץ המקור</span><select id="page-select" aria-label="עמוד בקובץ המקור"></select></label><button id="zoom-image" class="zoom-button" aria-label="הגדלת התמונה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"></path></svg><span>תמונה מלאה</span></button></div></div>
+  </dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title"><button id="close-about" class="icon-button about-close" aria-label="סגירה">×</button><span class="eyebrow">הרעיון שמאחורי האוסף</span><h2 id="about-title">מחולל קריאייטיב.</h2><div id="about-text"></div></dialog>
+  <dialog id="local-card-edit" aria-labelledby="local-card-edit-title"><form id="local-card-form"><header class="local-edit-header"><h2 id="local-card-edit-title">עריכת מודעה</h2><button type="button" id="local-card-cancel" aria-label="סגירה">×</button></header><p>השינויים נשמרים בדפדפן הזה ומופיעים בכל הקטגוריות שנבחרו.</p><div id="local-card-fields"></div><fieldset id="local-card-categories"><legend>קטגוריות</legend><p>אפשר לבחור כמה קטגוריות לאותה מודעה.</p><button type="button" id="local-add-category" class="local-add-category">+ יצירת קטגוריה חדשה</button><div id="local-category-list"></div></fieldset><p id="local-card-error" role="alert"></p><div class="local-edit-actions"><button type="submit" class="primary-button">שמירת שינויים</button><button type="button" id="local-card-cancel-bottom">ביטול</button></div></form></dialog>
+  <dialog id="gallery-bulk-dialog" aria-labelledby="gallery-bulk-title"><form id="gallery-bulk-form"><header class="local-edit-header"><h2 id="gallery-bulk-title">שיוך קבוצת מודעות</h2><button type="button" id="gallery-bulk-close" aria-label="סגירה">×</button></header><p id="gallery-bulk-dialog-count"></p><fieldset><legend>מה לעשות עם השיוכים הקיימים?</legend><label><input type="radio" name="bulk-action" value="add" checked> להוסיף את הקטגוריות שנבחרו לשיוכים הקיימים</label><label><input type="radio" name="bulk-action" value="replace"> להחליף את השיוכים הקיימים בקטגוריות שנבחרו</label></fieldset><label class="bulk-search-label">חיפוש קטגוריה <input id="gallery-bulk-search" type="search" autocomplete="off" placeholder="הקלידו שם קטגוריה"></label><fieldset><legend>בחירת קטגוריות</legend><div id="gallery-bulk-categories" class="gallery-bulk-categories"></div></fieldset><p id="gallery-bulk-error" role="alert"></p><div class="local-edit-actions"><button type="submit" class="primary-button">שמירת השיוך</button><button type="button" id="gallery-bulk-close-bottom">ביטול</button></div></form></dialog>
+  <dialog id="edit-dialog" aria-labelledby="edit-title"><form id="edit-form"><div class="edit-dialog-header"><h2 id="edit-title">עריכת טקסט</h2><button id="edit-cancel" class="icon-button" type="button" aria-label="סגירת העריכה">×</button></div><div id="edit-fields"></div><div class="edit-dialog-footer"><p>העדכון יופיע בטיוטה. כדי לפרסם לאורחים, לחצו על ״שמירת שינויים״ בסרגל העריכה.</p><button class="primary-button" type="submit">עדכון הטיוטה</button></div></form></dialog>
+  <script src="theme.js?v=3ddf5801cf" defer></script>
+  <p id="sort-help" class="sr-only">גררו לשינוי הסדר. במקלדת: רווח לבחירה, חצים למיקום, רווח לאישור ו־Escape לביטול. מודעות נשארות בתוך אותה טכניקה.</p><div id="sort-announcement" class="sr-only" role="status" aria-live="polite"></div>
+  <script src="reorder.js?v=4b41c4241d" defer></script>
+  <script src="custom-categories.js?v=4" defer></script><script src="editor.js?v=local-edit1" defer></script>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="lesson-additions.js" defer></script><script src="lesson-reviewed.js?v=1" defer></script><script src="lesson-variant-visuals.js?v=1" defer></script><script src="lesson-variant-cards.js?v=1" defer></script><script src="lesson-omission-cards.js?v=1" defer></script><script src="lesson-untouched-cards.js?v=1" defer></script><script src="lesson-parallel-cards.js?v=1" defer></script><script src="lesson-product-cards.js?v=1" defer></script><script src="lesson-artcopy-cards.js?v=1" defer></script><script src="lesson-grid-cards.js?v=1" defer></script><script src="lesson-accprint-cards.js?v=1" defer></script><script src="lesson-worlds-cards.js?v=1" defer></script><script src="logo-pdf-cards.js?v=2" defer></script><script src="subversion-cards.js?v=3" defer></script><script src="batch9-cards.js?v=1" defer></script><script src="typography-batch-cards.js?v=2" defer></script><script src="brief-marathon-cards.js?v=1" defer></script><script src="insight-cards.js?v=1" defer></script><script src="marathon-lab.js?v=1" defer></script><script src="message-to-creative-cards.js?v=1" defer></script><script src="white-night-cards.js?v=1" defer></script><script src="brand-growth-cards.js?v=2" defer></script><script src="legacy-round1-cards.js?v=1" defer></script><script src="economist-cards.js?v=1" defer></script><script src="heinz-pairing-cards.js?v=1" defer></script><script src="burger-joy-cards.js?v=1" defer></script><script src="absolut-archive-cards.js?v=2" defer></script><script src="minimalism-cards.js?v=1" defer></script><script src="minimalism-extra-cards.js?v=1" defer></script><script src="minimalism-more-cards.js?v=1" defer></script><script src="saint-opera-cards.js?v=1" defer></script><script src="review-store.js?v=6" defer></script><script src="cool-visual-cards.js?v=1" defer></script><script src="user-import-cards.js?v=1" defer></script><script src="upload-store.js?v=1" defer></script><script src="app.js?v=brand-exports1" defer></script>
+  <script src="atlas-ui.js?v=9ba81ce8ed" defer></script>
+</body>
+</html>
+
+

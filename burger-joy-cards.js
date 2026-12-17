@@ -1,0 +1,76 @@
+(() => {
+ window.burgerJoyCards=[
+  {
+    "id": "david-burger-joy-8",
+    "techniqueIndex": 17,
+    "brand": "Burger King",
+    "brandStatus": "visible",
+    "title": "רגע אחרי הלידה — 15:29",
+    "observation": "אישה על מיטת בית חולים אוכלת המבורגר ומחזיקה תינוק. ליד ההמבורגר מופיע הכיתוב ARRIVED AT 15:29.",
+    "message": "המוצר מוצג כחלק מרגע אישי אחרי הלידה.",
+    "mechanism": "הכיתוב שמשמש בדרך כלל לציון הגעת תינוק מוצמד למוצר, והתמונה מחברת בין שני אירועים באותו רגע.",
+    "decode": "מזהים את סביבת הלידה, התינוק וההמבורגר ואז קוראים מחדש את שעת ההגעה.",
+    "execution": "צילום אישי לכאורה, כיתוב קצר ולוגו שומרים על מיקוד ברגע ובמחווה.",
+    "takeaway": "חפשו מונח יומיומי שמקבל משמעות שנייה דרך התמונה והקשר האירוע.",
+    "visibleText": "ARRIVED AT 15:29",
+    "note": "מקור: BURGER KING 26'9 מהלך.ppt, שקופית 8; ייחוס ופרסום לא אומתו באופן עצמאי.",
+    "image": "media/lesson-sources/burger-joy-8.jpg",
+    "thumbnail": "media/lesson-sources/burger-joy-8.jpg",
+    "width": 860,
+    "height": 1290,
+    "sourceUrl": "",
+    "externalSources": [],
+    "supplemental": true,
+    "unverifiedPublication": true
+  },
+  {
+    "id": "david-burger-joy-9",
+    "techniqueIndex": 17,
+    "brand": "Burger King",
+    "brandStatus": "visible",
+    "title": "רגע אחרי הלידה — 18:51",
+    "observation": "אישה על מיטת בית חולים אוכלת המבורגר ומחזיקה תינוק. ליד ההמבורגר מופיע הכיתוב ARRIVED AT 18:51.",
+    "message": "המוצר מוצג כחלק מרגע אישי אחרי הלידה.",
+    "mechanism": "הכיתוב שמשמש בדרך כלל לציון הגעת תינוק מוצמד למוצר, והתמונה מחברת בין שני אירועים באותו רגע.",
+    "decode": "מזהים את סביבת הלידה, התינוק וההמבורגר ואז קוראים מחדש את שעת ההגעה.",
+    "execution": "צילום אישי לכאורה, כיתוב קצר ולוגו שומרים על מיקוד ברגע ובמחווה.",
+    "takeaway": "חפשו מונח יומיומי שמקבל משמעות שנייה דרך התמונה והקשר האירוע.",
+    "visibleText": "ARRIVED AT 18:51",
+    "note": "מקור: BURGER KING 26'9 מהלך.ppt, שקופית 9; ייחוס ופרסום לא אומתו באופן עצמאי.",
+    "image": "media/lesson-sources/burger-joy-9.jpg",
+    "thumbnail": "media/lesson-sources/burger-joy-9.jpg",
+    "width": 860,
+    "height": 1290,
+    "sourceUrl": "",
+    "externalSources": [],
+    "supplemental": true,
+    "unverifiedPublication": true
+  },
+  {
+    "id": "david-burger-joy-10",
+    "techniqueIndex": 17,
+    "brand": "Burger King",
+    "brandStatus": "visible",
+    "title": "רגע אחרי הלידה — 14:07",
+    "observation": "אישה על מיטת בית חולים אוכלת המבורגר ומחזיקה תינוק. ליד ההמבורגר מופיע הכיתוב ARRIVED AT 14:07.",
+    "message": "המוצר מוצג כחלק מרגע אישי אחרי הלידה.",
+    "mechanism": "הכיתוב שמשמש בדרך כלל לציון הגעת תינוק מוצמד למוצר, והתמונה מחברת בין שני אירועים באותו רגע.",
+    "decode": "מזהים את סביבת הלידה, התינוק וההמבורגר ואז קוראים מחדש את שעת ההגעה.",
+    "execution": "צילום אישי לכאורה, כיתוב קצר ולוגו שומרים על מיקוד ברגע ובמחווה.",
+    "takeaway": "חפשו מונח יומיומי שמקבל משמעות שנייה דרך התמונה והקשר האירוע.",
+    "visibleText": "ARRIVED AT 14:07",
+    "note": "מקור: BURGER KING 26'9 מהלך.ppt, שקופית 10; ייחוס ופרסום לא אומתו באופן עצמאי.",
+    "image": "media/lesson-sources/burger-joy-10.jpg",
+    "thumbnail": "media/lesson-sources/burger-joy-10.jpg",
+    "width": 860,
+    "height": 1290,
+    "sourceUrl": "",
+    "externalSources": [],
+    "supplemental": true,
+    "unverifiedPublication": true
+  }
+];
+ const l=window.moreCreativeLessons;if(!l)return; const ex=c=>({id:c.id,image:c.image,brand:c.brand,title:c.title,description:c.observation+' '+c.mechanism,source:c.note.replace(/^מקור: /,'')});
+ for(const name of ['artcopy','story','brandEmotion'])if(l[name])(l[name].existing ||= []).push(...window.burgerJoyCards.map(ex));
+ if(l.artcopy)l.artcopy.sections.splice(-1,0,['מקרה לבחינה','שעת הגעה עם שתי קריאות','<p>בסדרה המופיעה במצגת, המילים ARRIVED AT ושעת ההגעה ממוקמות לצד המבורגר בתמונה של הורה ותינוק בבית חולים. השילוב מאפשר לקרוא את שעת ההגעה ביחס למוצר, כשברקע נמצא גם רגע הלידה.</p><p>בחנו מה התמונה מוסיפה לכיתוב ומה הכיתוב מוסיף לתמונה. בתכנון סצנה אישית ורגישה, בדקו גם כיצד הדמויות מוצגות ואילו הנחות הקריאייטיב מבקש מהקהל להשלים.</p><p class="note">מקור: מצגת BURGER KING, שקופיות 8–10. ייחוס, תנאי הפרסום ונתוני התוצאות במצגת לא אומתו.</p>']);
+})();
